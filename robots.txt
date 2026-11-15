@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xpproduction.github.io/sitemap.xml
